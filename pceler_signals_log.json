@@ -2459,5 +2459,18 @@
     "dist_umbral": 0.15,
     "direccion_4h": "bajista",
     "logged_at": "2026-12-05T07:50:35.153509+00:00"
+  },
+  {
+    "timestamp": "2026-12-05T09:15:00+00:00",
+    "symbol": "XRPUSDT",
+    "tf": "15m",
+    "tipo": "SHORT",
+    "precio": 0.7523,
+    "macd_pct": 0.6424,
+    "dist_pct": 0.2209,
+    "elong_umbral": 0.25,
+    "dist_umbral": 0.15,
+    "direccion_4h": "bajista",
+    "logged_at": "2026-12-05T09:42:50.393349+00:00"
   }
 ]
