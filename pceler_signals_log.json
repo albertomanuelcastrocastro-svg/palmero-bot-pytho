@@ -2576,5 +2576,18 @@
     "dist_umbral": 0.15,
     "direccion_4h": "alcista",
     "logged_at": "2026-12-07T15:09:32.623506+00:00"
+  },
+  {
+    "timestamp": "2026-12-03T20:15:00+00:00",
+    "symbol": "SOLUSDT",
+    "tf": "15m",
+    "tipo": "SHORT",
+    "precio": 67.44,
+    "macd_pct": 0.2979,
+    "dist_pct": 0.1561,
+    "elong_umbral": 0.25,
+    "dist_umbral": 0.15,
+    "direccion_4h": "bajista",
+    "logged_at": "2026-12-08T10:07:55.536444+00:00"
   }
 ]
